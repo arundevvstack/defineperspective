@@ -97,14 +97,14 @@ export default function AIStudiosPage() {
           
           {[
             {
-              title: "Best AI Video Production Company in Kerala | DP AI Studio India",
+              title: "AI Media Production",
               href: "/services/ai-media-production",
               icon: Sparkles,
               color: "from-primary-accent to-primary-accent",
               desc: "Generative video, photorealistic avatars, and automated multilingual dubbing for global scale.",
             },
             {
-              title: "Best AI Video Production Company in Kerala | DP AI Studio India",
+              title: "CGI & Virtual Production",
               href: "/services/cgi-virtual-production",
               icon: Wand2,
               color: "from-primary-accent to-primary-accent",
