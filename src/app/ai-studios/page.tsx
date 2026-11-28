@@ -98,7 +98,7 @@ export default function AIStudiosPage() {
           {[
             {
               title: "AI Media Production",
-              href: "/services/ai-media-production",
+              href: "/ai-video-production-services",
               icon: Sparkles,
               color: "from-primary-accent to-primary-accent",
               desc: "Generative video, photorealistic avatars, and automated multilingual dubbing for global scale.",
