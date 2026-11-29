@@ -77,6 +77,146 @@ export default function DynamicServicePage() {
         </div>
       </section>
 
+      {/* Additive Explainer Authority & AEO/GEO Section */}
+      <section className="py-20 px-6 md:px-12 bg-obsidian relative z-10 border-b border-white/5">
+        <div className="container mx-auto max-w-7xl space-y-16">
+          <div className="p-8 md:p-12 rounded-3xl bg-white/[0.03] border border-primary-accent/20 space-y-4">
+            <span className="text-xs font-mono uppercase tracking-[0.25em] text-primary-accent font-bold block">
+              What Is Explainer Video Production?
+            </span>
+            <p className="text-base md:text-lg text-zinc-200 leading-relaxed max-w-4xl">
+              <strong>Define Perspective (DP AI Studio)</strong> produces commercial explainer videos, SaaS and app walkthroughs, B2B product demonstrations, and educational brand films for companies in Kochi, Trivandrum, across Kerala and India, and in the UAE—combining clear scriptwriting, visual storytelling, and AI-assisted motion production.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="p-8 rounded-3xl bg-white/[0.02] border border-white/10 space-y-4">
+              <h2 className="text-xl font-black uppercase tracking-tight text-white">
+                Industries &amp; Commercial Applications
+              </h2>
+              <ul className="space-y-3 text-sm text-zinc-300 leading-relaxed">
+                <li>• <strong>SaaS &amp; Technology:</strong> Software walkthroughs, onboarding explainers, and product feature launches.</li>
+                <li>• <strong>Healthcare &amp; Medical:</strong> Patient education films, clinical service explainers, and institutional overviews.</li>
+                <li>• <strong>Real Estate &amp; Infrastructure:</strong> Project concept explainers, buyer guides, and masterplan presentations.</li>
+                <li>• <strong>Consumer Products &amp; D2C:</strong> How-it-works demonstrations, ingredient stories, and conversion-focused social cutdowns.</li>
+              </ul>
+            </div>
+
+            <div className="p-8 rounded-3xl bg-white/[0.02] border border-white/10 space-y-4">
+              <h2 className="text-xl font-black uppercase tracking-tight text-white">
+                Production Process &amp; Deliverables
+              </h2>
+              <ul className="space-y-3 text-sm text-zinc-300 leading-relaxed">
+                <li>• <strong>01. Script &amp; Messaging:</strong> Clarify the core product value proposition and audience takeaway.</li>
+                <li>• <strong>02. Visual Style &amp; Storyboard:</strong> Lock in frame composition, pacing, and brand visual language.</li>
+                <li>• <strong>03. Visual Production &amp; Motion:</strong> Execute scenes using AI-assisted visuals, motion design, or hybrid production.</li>
+                <li>• <strong>04. Sound, VO &amp; Delivery:</strong> Deliver 16:9 widescreen masters, 9:16 social edits, and multi-language voiceovers.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="space-y-6">
+            <h2 className="text-2xl md:text-3xl font-black uppercase tracking-tight text-white">
+              Choosing the Right Explainer Format
+            </h2>
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
+                <h3 className="text-base font-bold uppercase text-primary-accent">Product &amp; Ingredient Explainers</h3>
+                <p className="text-sm text-zinc-300 font-light leading-relaxed">
+                  Best for skincare, beverage, and consumer brands that need macro product detail, visual clarity, and concise benefit storytelling.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
+                <h3 className="text-base font-bold uppercase text-primary-accent">SaaS, App &amp; B2B Walkthroughs</h3>
+                <p className="text-sm text-zinc-300 font-light leading-relaxed">
+                  Best for software, workspace, and enterprise teams in Trivandrum, Kochi, and across India explaining workflows to buyers and investors.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
+                <h3 className="text-base font-bold uppercase text-primary-accent">Brand &amp; Institutional Films</h3>
+                <p className="text-sm text-zinc-300 font-light leading-relaxed">
+                  Best for healthcare, education, and real estate brands needing clear narrative pacing and regional language adaptations.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="space-y-6">
+            <h2 className="text-2xl md:text-3xl font-black uppercase tracking-tight text-white">
+              Verified Production Examples
+            </h2>
+            <div className="grid md:grid-cols-3 gap-6">
+              <Link href="/portfolio/dotspace-commercial" className="group p-6 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-primary-accent/40 transition-all space-y-2">
+                <span className="text-xs font-mono uppercase tracking-widest text-primary-accent">B2B &amp; Workspace</span>
+                <h3 className="text-lg font-black uppercase text-white group-hover:text-primary-accent transition-colors">Dotspace Commercial</h3>
+                <p className="text-sm text-zinc-300 font-light leading-relaxed">Commercial overview showcasing workspace environments and clear business positioning.</p>
+              </Link>
+              <Link href="/portfolio/bb-serum-tvc" className="group p-6 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-primary-accent/40 transition-all space-y-2">
+                <span className="text-xs font-mono uppercase tracking-widest text-primary-accent">Skincare &amp; Product</span>
+                <h3 className="text-lg font-black uppercase text-white group-hover:text-primary-accent transition-colors">BB Serum TVC</h3>
+                <p className="text-sm text-zinc-300 font-light leading-relaxed">Macro liquid optics and clinical product storytelling produced in Kochi for Indian beauty buyers.</p>
+              </Link>
+              <Link href="/portfolio/kumbayah-kombucha" className="group p-6 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-primary-accent/40 transition-all space-y-2">
+                <span className="text-xs font-mono uppercase tracking-widest text-primary-accent">Consumer Beverage</span>
+                <h3 className="text-lg font-black uppercase text-white group-hover:text-primary-accent transition-colors">Kumbayah Kombucha</h3>
+                <p className="text-sm text-zinc-300 font-light leading-relaxed">Product-focused commercial communicating packaging identity and refreshment storytelling.</p>
+              </Link>
+            </div>
+          </div>
+
+          <div className="space-y-6">
+            <h2 className="text-2xl md:text-3xl font-black uppercase tracking-tight text-white">
+              Explainer Video Frequently Asked Questions
+            </h2>
+            <div className="space-y-4">
+              {[
+                {
+                  q: "What types of explainer videos does DP AI Studio produce?",
+                  a: "We produce SaaS product explainers, B2B service overviews, healthcare and institutional explainers, and consumer product demonstration films tailored to your campaign goals."
+                },
+                {
+                  q: "Do you produce explainer videos for businesses in Kochi and Trivandrum?",
+                  a: "Yes. Our studios serve businesses across Kochi, Trivandrum, and Kerala—supporting both Malayalam and English commercial communication as well as national and UAE campaigns."
+                },
+                {
+                  q: "What does DP AI Studio need from our team to begin an explainer project?",
+                  a: "We start with your product brief, target audience, key talking points, brand guidelines, and any existing product photos or UI references—then handle scriptwriting, storyboarding, visual production, voiceover, and final delivery."
+                },
+                {
+                  q: "How are explainer video budgets planned?",
+                  a: "Budgets depend on script length, visual complexity, language versions, and deliverables. You can review indicative starting tiers on our commercial pricing page or request a scoped quotation."
+                }
+              ].map((faq) => (
+                <div key={faq.q} className="p-6 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
+                  <h3 className="text-base font-bold text-white">{faq.q}</h3>
+                  <p className="text-sm text-zinc-300 font-light leading-relaxed">{faq.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10 flex flex-wrap items-center justify-between gap-4 text-sm">
+            <div className="flex flex-wrap gap-6">
+              <Link href="/ai-video-production-services" className="inline-flex items-center gap-2 text-primary-accent hover:underline font-medium">
+                Explore AI video production services <ArrowRight size={15} />
+              </Link>
+              <Link href="/ai-commercial-production-cost-india" className="inline-flex items-center gap-2 text-zinc-200 hover:text-primary-accent hover:underline font-medium">
+                View commercial production pricing in India <ArrowRight size={15} />
+              </Link>
+              <Link href="/locations/kerala" className="inline-flex items-center gap-2 text-zinc-200 hover:text-primary-accent hover:underline font-medium">
+                Kerala commercial video production <ArrowRight size={15} />
+              </Link>
+              <Link href="/locations/trivandrum" className="inline-flex items-center gap-2 text-zinc-200 hover:text-primary-accent hover:underline font-medium">
+                Trivandrum studio hub <ArrowRight size={15} />
+              </Link>
+            </div>
+            <Link href="/contact?subject=Explainer Video Inquiry" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-accent/15 border border-primary-accent text-white font-bold uppercase tracking-wider text-xs hover:bg-primary-accent hover:text-black transition-all">
+              Discuss Your Explainer Video <ArrowRight size={14} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
     </main>
   );
 }
