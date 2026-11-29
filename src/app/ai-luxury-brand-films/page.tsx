@@ -173,7 +173,7 @@ export default function LuxuryPage() {
                   </span>
                 </Link>
 
-                <Link href="/case-studies/urban-fashion-02" className="group p-8 rounded-3xl bg-white/[0.02] border border-white/10 hover:border-primary-accent/40 transition-all space-y-4">
+                <Link href="/portfolio/urban-fashion" className="group p-8 rounded-3xl bg-white/[0.02] border border-white/10 hover:border-primary-accent/40 transition-all space-y-4">
                   <span className="text-[10px] font-mono uppercase tracking-widest text-primary-accent">Fashion Campaign</span>
                   <h3 className="text-xl font-black uppercase text-white group-hover:text-primary-accent transition-colors">
                     Urban Fashion 02

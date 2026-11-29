@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import ResearchReportTemplate from "@/components/seo/ResearchReportTemplate";
 import CommercialBudgetEstimator from "@/components/ai-video-hub/CommercialBudgetEstimator";
 
@@ -175,6 +176,28 @@ export default function AICostReportPage() {
                     <li>• Agreed commercial usage rights for your campaign channels</li>
                   </ul>
                 </div>
+              </div>
+              <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10 space-y-3">
+                <h3 className="text-sm font-bold uppercase text-white">Explore Related Production Services</h3>
+                <p className="text-sm text-zinc-400 leading-relaxed">
+                  Review our{" "}
+                  <Link href="/ai-video-production-company-india" className="text-primary-accent hover:underline">
+                    AI video production services in India
+                  </Link>
+                  ,{" "}
+                  <Link href="/ai-tvc-production" className="text-primary-accent hover:underline">
+                    broadcast TVC production
+                  </Link>
+                  , and{" "}
+                  <Link href="/ai-luxury-brand-films" className="text-primary-accent hover:underline">
+                    luxury brand films
+                  </Link>
+                  , or{" "}
+                  <Link href="/contact" className="text-white underline hover:text-primary-accent">
+                    contact our team for a custom project quotation
+                  </Link>
+                  .
+                </p>
               </div>
             </div>
           )
