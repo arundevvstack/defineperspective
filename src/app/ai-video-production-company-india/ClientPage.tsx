@@ -431,6 +431,37 @@ export default function AIVideoProductionIndiaClient() {
          </div>
       </section>
 
+      {/* NATIONAL AEO / GEO OVERVIEW BLOCK */}
+      <section className="section-pad bg-obsidian border-t border-white/5">
+         <div className="container-max">
+            <div className="p-8 md:p-12 rounded-3xl bg-white/[0.03] border border-white/10 space-y-6">
+               <p className="text-xs font-mono uppercase tracking-[0.25em] text-primary-accent">
+                  National Commercial Coverage
+               </p>
+               <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight text-white">
+                  AI Video &amp; Commercial Production Across India
+               </h2>
+               <p className="text-sm md:text-base text-zinc-300 font-light leading-relaxed max-w-4xl">
+                  <strong>Define Perspective (DP AI Studio)</strong> is an AI-powered commercial filmmaking and video production company serving brands across India—including Kochi and Trivandrum in Kerala, Bengaluru, Mumbai, Chennai, Hyderabad, and Delhi—as well as the UAE. We produce TV commercials, product advertisements, luxury brand films, and social campaign videos guided by experienced commercial filmmakers.
+               </p>
+               <div className="pt-4 border-t border-white/10 flex flex-wrap gap-6 text-sm">
+                  <Link href="/ai-commercial-production-cost-india" className="inline-flex items-center gap-2 text-primary-accent hover:underline font-medium">
+                     Commercial production pricing &amp; budget estimator <ArrowRight size={15} />
+                  </Link>
+                  <Link href="/ai-luxury-brand-films" className="inline-flex items-center gap-2 text-zinc-300 hover:text-white hover:underline font-medium">
+                     Luxury brand films <ArrowRight size={15} />
+                  </Link>
+                  <Link href="/locations/kerala" className="inline-flex items-center gap-2 text-zinc-300 hover:text-white hover:underline font-medium">
+                     Kerala studio hub <ArrowRight size={15} />
+                  </Link>
+                  <Link href="/locations/kochi" className="inline-flex items-center gap-2 text-zinc-300 hover:text-white hover:underline font-medium">
+                     Kochi production division <ArrowRight size={15} />
+                  </Link>
+               </div>
+            </div>
+         </div>
+      </section>
+
       <BlueprintLeadMagnet />
 
       <FAQSection 

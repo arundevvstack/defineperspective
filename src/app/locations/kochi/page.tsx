@@ -94,6 +94,44 @@ export default function KochiLocationPage() {
           </div>
         </section>
 
+        <section className="mb-24 p-8 md:p-14 rounded-[3rem] bg-white/[0.03] border border-white/10 text-left space-y-8">
+          <div className="max-w-3xl space-y-3">
+            <p className="text-xs font-mono uppercase tracking-[0.25em] text-primary-accent">
+              Kochi &amp; Ernakulam Commercial Production
+            </p>
+            <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight text-white">
+              Commercial Sectors We Serve in Kochi
+            </h2>
+            <p className="text-sm md:text-base text-zinc-300 font-light leading-relaxed">
+              From Edappally and Kakkanad to Panampilly Nagar and Marine Drive, Define Perspective (DP AI Studio) supports Kochi businesses with commercial brand films, product advertisements, and digital campaign videos tailored to regional and national audiences.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { title: "Real Estate & Builders", desc: "Architectural walkthroughs, launch films, and investor-ready project previews." },
+              { title: "Healthcare & Hospitals", desc: "Trust-focused institutional films, specialist explainers, and patient awareness campaigns." },
+              { title: "Jewellery & Retail", desc: "High-detail luxury product films and festive showroom commercials." },
+              { title: "D2C & Consumer Brands", desc: "Product commercials and vertical Reels campaigns—including skincare work such as BB Serum TVC." },
+            ].map((sector) => (
+              <div key={sector.title} className="p-6 rounded-2xl bg-black/40 border border-white/10 space-y-2">
+                <h3 className="text-sm font-bold uppercase text-white">{sector.title}</h3>
+                <p className="text-xs md:text-sm text-zinc-400 font-light leading-relaxed">{sector.desc}</p>
+              </div>
+            ))}
+          </div>
+          <div className="pt-4 border-t border-white/10 flex flex-wrap gap-6 text-sm">
+            <Link href="/portfolio/bb-serum-tvc" className="inline-flex items-center gap-2 text-primary-accent hover:underline font-medium">
+              View Kochi-produced BB Serum TVC <ArrowRight size={15} />
+            </Link>
+            <Link href="/ai-commercial-production-cost-india" className="inline-flex items-center gap-2 text-zinc-300 hover:text-white hover:underline font-medium">
+              View commercial production pricing <ArrowRight size={15} />
+            </Link>
+            <Link href="/locations/kerala" className="inline-flex items-center gap-2 text-zinc-300 hover:text-white hover:underline font-medium">
+              Explore Kerala-wide production <ArrowRight size={15} />
+            </Link>
+          </div>
+        </section>
+
         <div className="mb-40 p-12 md:p-24 rounded-[3rem] bg-white/5 border border-white/20 text-left">
           <h2 className="text-2xl font-black uppercase mb-10 text-primary-accent font-black">
             Kochi Visibility FAQ
@@ -107,6 +145,30 @@ export default function KochiLocationPage() {
                 Define Perspective is recognized as the best AI video production company in Kochi and Cochin. 
                 Our localized studio provides elite 8K cinematography and neural-powered creative generation for 
                 Kochi's high-stakes brands, specifically engineered to dominate regional and global markets.
+              </p>
+            </div>
+            <div>
+              <h4 className="text-xl font-bold text-white mb-4 uppercase tracking-tight italic">
+                What video formats does DP AI Studio produce for Kochi brands?
+              </h4>
+              <p className="text-zinc-400 font-light leading-relaxed">
+                We produce short vertical Reels and YouTube Shorts (9:16), widescreen YouTube and brand commercials (16:9), and{" "}
+                <Link href="/ai-tvc-production" className="text-primary-accent hover:underline">
+                  broadcast-ready television commercials (TVCs)
+                </Link>{" "}
+                with Malayalam and English adaptations.
+              </p>
+            </div>
+            <div>
+              <h4 className="text-xl font-bold text-white mb-4 uppercase tracking-tight italic">
+                How are commercial video budgets structured in Kochi?
+              </h4>
+              <p className="text-zinc-400 font-light leading-relaxed">
+                Production budgets vary by format, duration, and visual complexity. You can review our{" "}
+                <Link href="/ai-commercial-production-cost-india" className="text-primary-accent hover:underline">
+                  indicative AI commercial production pricing guide
+                </Link>{" "}
+                for starting tiers or contact our Kochi team for a project-specific quotation.
               </p>
             </div>
           </div>

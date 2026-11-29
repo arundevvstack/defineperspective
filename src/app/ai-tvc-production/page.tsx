@@ -364,6 +364,51 @@ export default function AITVCProductionPage() {
           </div>
         </section>
 
+        {/* BROADCAST DELIVERABLES & BUDGETING (ADDITIVE AEO/GEO) */}
+        <section className="container mx-auto px-6 md:px-12 max-w-6xl mb-28">
+          <div className="p-8 md:p-12 rounded-[2rem] bg-white/[0.03] border border-white/10 space-y-8">
+            <div className="max-w-3xl space-y-3">
+              <p className="text-xs font-mono uppercase tracking-[0.25em] text-primary-accent">
+                Commercial TVC Overview &amp; Deliverables
+              </p>
+              <h2 className="text-3xl md:text-4xl font-black uppercase tracking-tight text-white">
+                Broadcast-Ready TVCs &amp; Multi-Market Formats
+              </h2>
+              <p className="text-sm md:text-base text-zinc-300 font-light leading-relaxed">
+                Define Perspective (DP AI Studio) produces television commercials, digital brand films, and product ad films for brands across Kochi, Kerala, India, and the UAE—combining director-led creative strategy, visual production, editing, colour grading, and commercial sound finishing.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="p-6 rounded-2xl bg-black/40 border border-white/10 space-y-2">
+                <h3 className="text-base font-bold uppercase text-white">16:9 Broadcast &amp; Digital Masters</h3>
+                <p className="text-sm text-zinc-400 font-light leading-relaxed">
+                  Widescreen commercial masters prepared for television, cinema pre-roll, YouTube, and brand launch campaigns.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-black/40 border border-white/10 space-y-2">
+                <h3 className="text-base font-bold uppercase text-white">9:16 &amp; 1:1 Campaign Cutdowns</h3>
+                <p className="text-sm text-zinc-400 font-light leading-relaxed">
+                  Platform-adapted vertical and square edits engineered to keep product framing and headlines crisp on mobile feeds.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-black/40 border border-white/10 space-y-2">
+                <h3 className="text-base font-bold uppercase text-white">Multi-Language Adaptations</h3>
+                <p className="text-sm text-zinc-400 font-light leading-relaxed">
+                  Structured localization across Malayalam, Tamil, Hindi, and English campaign versions without organizing separate physical shoots.
+                </p>
+              </div>
+            </div>
+            <div className="pt-4 border-t border-white/10 flex flex-wrap gap-6 text-sm">
+              <Link href="/ai-commercial-production-cost-india" className="inline-flex items-center gap-2 text-primary-accent hover:underline font-medium">
+                Explore indicative AI commercial production pricing in India <ArrowRight size={15} />
+              </Link>
+              <Link href="/ai-video-production-company-india" className="inline-flex items-center gap-2 text-zinc-300 hover:text-white hover:underline font-medium">
+                View our national AI video production services <ArrowRight size={15} />
+              </Link>
+            </div>
+          </div>
+        </section>
+
         {/* BOTTOM CTA */}
         <section className="container mx-auto px-6 md:px-12 max-w-6xl">
           <div className="p-16 rounded-[2rem] border border-primary-accent/20 bg-gradient-to-b from-primary-accent/10 to-transparent flex flex-col items-center text-center">
