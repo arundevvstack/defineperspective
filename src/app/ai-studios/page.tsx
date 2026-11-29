@@ -64,48 +64,46 @@ export default function AIStudiosPage() {
   };
 
   return (
-    <main className="min-h-screen bg-obsidian text-white pt-40 px-6 md:px-12 relative overflow-hidden">
+    <main className="min-h-screen bg-obsidian text-white pt-32 md:pt-36 pb-16 px-6 md:px-12 relative overflow-x-clip">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      
-      <GlassNavbar /> {/* Cinematic Backgrounds */}
-      <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-transparent border-2 border-primary-accent/10 blur-[200px] rounded-full pointer-events-none hover:bg-transparent    transition-all duration-300" />
-      <div className="absolute bottom-1/4 left-0 w-[500px] h-[500px] bg-transparent border-2 border-primary-accent/10 blur-[180px] rounded-full pointer-events-none hover:bg-transparent    transition-all duration-300" />
+
+      <GlassNavbar />
       <div className="container mx-auto max-w-6xl relative z-10">
-        
+
         {/* 1. HERO */}
-        <header className="mb-20 text-center flex flex-col items-center">
-          <div className="h-14 w-14 rounded-2xl border border-primary-accent/60 bg-white/[0.03] flex items-center justify-center text-primary-accent mb-8">
+        <header className="mb-16 md:mb-24 text-center flex flex-col items-center">
+          <div className="h-14 w-14 rounded-2xl border border-primary-accent/60 bg-white/[0.03] flex items-center justify-center text-primary-accent mb-7">
             <Cpu size={28} />
           </div>
           <p className="text-xs font-mono uppercase tracking-[0.3em] text-primary-accent mb-4">
             DP AI Studio
           </p>
-          <h1 className="text-6xl md:text-[9.6rem] font-blacker uppercase mb-8 leading-[0.8] text-white">
+          <h1 className="text-5xl sm:text-7xl md:text-[8.5rem] lg:text-[9.6rem] font-blacker uppercase mb-8 leading-[0.85] text-white">
             DP AI
             <span className="text-primary-accent italic">Studios_</span>
           </h1>
           <p className="text-xl md:text-3xl font-bold tracking-tight text-white max-w-3xl mb-5">
             AI-powered commercial film, advertising and visual production.
           </p>
-          <p className="text-base md:text-xl text-zinc-300 font-light max-w-3xl leading-relaxed">
+          <p className="text-base md:text-xl text-zinc-200 font-light max-w-3xl leading-relaxed">
             A creative production studio combining filmmaking, cinematic storytelling, creative direction and emerging AI production technology to create commercial visuals for brands.
           </p>
         </header>
 
         {/* 2. PRODUCTION CAPABILITIES */}
-        <section className="mb-20 p-8 md:p-12 rounded-[2.5rem] border border-white/10 bg-white/[0.02]">
+        <section className="mb-16 md:mb-24 border-t border-white/10 pt-12">
           <div className="max-w-3xl mb-8 space-y-2">
             <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent">
               Production Capabilities
             </p>
             <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight text-white">
-              Commercial Film & Visual Production Services
+              Commercial Film &amp; Visual Production Services
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-1">
             {[
               { name: "AI Commercial Films", href: "/ai-commercial-production-india" },
               { name: "AI Product Advertising", href: "/ai-product-commercials" },
@@ -121,19 +119,19 @@ export default function AIStudiosPage() {
               <Link
                 key={cap.name}
                 href={cap.href}
-                className="group p-4 rounded-2xl border border-white/10 bg-black/30 hover:border-primary-accent/50 transition-colors flex items-center justify-between gap-3"
+                className="group py-4 border-b border-white/10 hover:border-primary-accent/60 transition-colors flex items-center justify-between gap-3"
               >
-                <span className="text-xs font-bold uppercase tracking-wide text-zinc-200 group-hover:text-white">
+                <span className="text-sm font-semibold uppercase tracking-wide text-zinc-200 group-hover:text-white">
                   {cap.name}
                 </span>
-                <ArrowRight size={14} className="text-zinc-500 group-hover:text-primary-accent shrink-0 transition-colors" />
+                <ArrowRight size={15} className="text-zinc-400 group-hover:text-primary-accent shrink-0 transition-colors" />
               </Link>
             ))}
           </div>
         </section>
 
         {/* 3. OUR PRODUCTION DIVISIONS */}
-        <section className="mb-20 space-y-8">
+        <section className="mb-16 md:mb-24 space-y-8">
           <div className="space-y-2">
             <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent">
               Our Production Divisions
@@ -162,22 +160,22 @@ export default function AIStudiosPage() {
               <Link
                 key={pillar.title}
                 href={pillar.href}
-                className="group cursor-pointer relative p-10 rounded-[2.5rem] border border-white/10 bg-white/[0.03] overflow-hidden transition-all duration-300 hover:border-primary-accent/50"
+                className="group cursor-pointer relative p-8 md:p-10 rounded-[2rem] border border-white/15 bg-white/[0.03] overflow-hidden transition-all duration-300 hover:border-primary-accent/60"
               >
-                <div className="mb-8 h-14 w-14 rounded-2xl border border-primary-accent/40 bg-primary-accent/10 flex items-center justify-center text-primary-accent group-hover:scale-105 transition-transform">
+                <div className="mb-7 h-14 w-14 rounded-2xl border border-primary-accent/40 bg-primary-accent/10 flex items-center justify-center text-primary-accent group-hover:scale-105 transition-transform">
                   <pillar.icon size={28} />
                 </div>
                 <h3 className="text-2xl md:text-3xl font-black uppercase tracking-tight text-white mb-4">
                   {pillar.title}
                 </h3>
-                <p className="text-base text-zinc-400 font-light leading-relaxed mb-8">
+                <p className="text-base md:text-lg text-zinc-300 font-light leading-relaxed mb-8">
                   {pillar.desc}
                 </p>
-                <div className="flex items-center gap-3 text-xs font-mono tracking-widest uppercase text-zinc-200 group-hover:text-primary-accent transition-colors">
+                <div className="flex items-center gap-3 text-xs font-mono tracking-widest uppercase text-zinc-100 group-hover:text-primary-accent transition-colors">
                   {pillar.cta}
                   <ArrowRight size={15} className="group-hover:translate-x-1.5 transition-transform" />
                 </div>
-                <span className="absolute -right-6 -bottom-10 text-[9rem] font-black text-white/[0.04] pointer-events-none italic">
+                <span className="absolute -right-6 -bottom-10 text-[8rem] font-black text-white/[0.04] pointer-events-none italic">
                   0{pIdx + 1}
                 </span>
               </Link>
@@ -186,16 +184,16 @@ export default function AIStudiosPage() {
         </section>
 
         {/* 4. CREATIVE & PRODUCTION EXPERTISE */}
-        <section className="mb-20 p-8 md:p-12 rounded-[2.5rem] border border-white/10 bg-white/[0.02]">
+        <section className="mb-16 md:mb-24 p-8 md:p-12 rounded-[2rem] border border-white/10 bg-white/[0.02]">
           <div className="max-w-3xl mb-8 space-y-2">
             <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent">
-              Creative & Production Expertise
+              Creative &amp; Production Expertise
             </p>
             <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight text-white">
               Filmmaking Craft Across Every Stage
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-5">
             {[
               "Creative concept and campaign development",
               "Art direction and visual development",
@@ -206,12 +204,9 @@ export default function AIStudiosPage() {
               "Editing, compositing and finishing",
               "Sound design and commercial delivery",
             ].map((item) => (
-              <div
-                key={item}
-                className="p-5 rounded-2xl border border-white/10 bg-black/30 flex items-start gap-3"
-              >
-                <CheckCircle2 size={16} className="text-primary-accent shrink-0 mt-0.5" />
-                <span className="text-sm text-zinc-300 font-light leading-snug">
+              <div key={item} className="flex items-start gap-3">
+                <CheckCircle2 size={18} className="text-primary-accent shrink-0 mt-0.5" />
+                <span className="text-sm md:text-base text-zinc-200 font-light leading-snug">
                   {item}
                 </span>
               </div>
@@ -220,19 +215,19 @@ export default function AIStudiosPage() {
         </section>
 
         {/* 5. SELECTED WORK / PRODUCTION PROOF */}
-        <section className="mb-20 space-y-8">
+        <section className="mb-16 md:mb-24 space-y-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-2">
               <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent">
                 Selected Work
               </p>
               <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight text-white">
-                Production Proof & Portfolio
+                Production Proof &amp; Portfolio
               </h2>
             </div>
             <Link
               href="/portfolio"
-              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-300 hover:text-primary-accent transition-colors"
+              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-200 hover:text-primary-accent transition-colors"
             >
               View Full Portfolio <ArrowRight size={14} />
             </Link>
@@ -241,7 +236,7 @@ export default function AIStudiosPage() {
           <div className="grid md:grid-cols-2 gap-6">
             <Link
               href="/case-studies/red-chamber-ai-music-video-production"
-              className="group rounded-[2rem] border border-white/10 bg-white/[0.03] overflow-hidden hover:border-primary-accent/50 transition-all"
+              className="group rounded-[2rem] border border-white/15 bg-white/[0.03] overflow-hidden hover:border-primary-accent/60 transition-all"
             >
               <div className="relative aspect-video w-full overflow-hidden">
                 <Image
@@ -251,14 +246,14 @@ export default function AIStudiosPage() {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
-              <div className="p-7 space-y-2">
-                <p className="text-[10px] font-mono uppercase tracking-widest text-primary-accent">
+              <div className="p-7 md:p-8 space-y-2.5">
+                <p className="text-xs font-mono uppercase tracking-widest text-primary-accent">
                   Cinematic Case Study
                 </p>
-                <h3 className="text-xl font-black uppercase tracking-tight text-white group-hover:text-primary-accent transition-colors">
+                <h3 className="text-xl md:text-2xl font-black uppercase tracking-tight text-white group-hover:text-primary-accent transition-colors">
                   Red Chamber
                 </h3>
-                <p className="text-sm text-zinc-400 font-light leading-relaxed">
+                <p className="text-sm md:text-base text-zinc-300 font-light leading-relaxed">
                   Narrative-driven AI music video and virtual production exploring moody lighting, camera framing, and character continuity.
                 </p>
               </div>
@@ -266,7 +261,7 @@ export default function AIStudiosPage() {
 
             <Link
               href="/portfolio/kumbayah-kombucha"
-              className="group rounded-[2rem] border border-white/10 bg-white/[0.03] overflow-hidden hover:border-primary-accent/50 transition-all"
+              className="group rounded-[2rem] border border-white/15 bg-white/[0.03] overflow-hidden hover:border-primary-accent/60 transition-all"
             >
               <div className="relative aspect-video w-full overflow-hidden">
                 <Image
@@ -276,21 +271,21 @@ export default function AIStudiosPage() {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
-              <div className="p-7 space-y-2">
-                <p className="text-[10px] font-mono uppercase tracking-widest text-primary-accent">
-                  Food & Beverage Commercial
+              <div className="p-7 md:p-8 space-y-2.5">
+                <p className="text-xs font-mono uppercase tracking-widest text-primary-accent">
+                  Food &amp; Beverage Commercial
                 </p>
-                <h3 className="text-xl font-black uppercase tracking-tight text-white group-hover:text-primary-accent transition-colors">
+                <h3 className="text-xl md:text-2xl font-black uppercase tracking-tight text-white group-hover:text-primary-accent transition-colors">
                   Kumbayah Kombucha
                 </h3>
-                <p className="text-sm text-zinc-400 font-light leading-relaxed">
+                <p className="text-sm md:text-base text-zinc-300 font-light leading-relaxed">
                   Product-focused beverage campaign combining packaging fidelity, liquid motion, and commercial brand direction.
                 </p>
               </div>
             </Link>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-5">
             {[
               {
                 title: "SHE Diamond",
@@ -320,21 +315,21 @@ export default function AIStudiosPage() {
               <Link
                 key={work.href}
                 href={work.href}
-                className="group p-6 rounded-3xl border border-white/10 bg-white/[0.02] hover:border-primary-accent/40 transition-all flex flex-col justify-between gap-4"
+                className="group p-6 md:p-7 rounded-3xl border border-white/15 bg-white/[0.03] hover:border-primary-accent/60 transition-all flex flex-col justify-between gap-5"
               >
-                <div className="space-y-2">
-                  <p className="text-[10px] font-mono uppercase tracking-widest text-primary-accent">
+                <div className="space-y-2.5">
+                  <p className="text-xs font-mono uppercase tracking-widest text-primary-accent">
                     {work.category}
                   </p>
-                  <h3 className="text-base font-black uppercase tracking-tight text-white group-hover:text-primary-accent transition-colors">
+                  <h3 className="text-lg font-black uppercase tracking-tight text-white group-hover:text-primary-accent transition-colors">
                     {work.title}
                   </h3>
-                  <p className="text-xs text-zinc-400 font-light leading-relaxed">
+                  <p className="text-sm text-zinc-300 font-light leading-relaxed">
                     {work.desc}
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-zinc-300 group-hover:text-white">
-                  View Project <ArrowRight size={13} />
+                <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-200 group-hover:text-white">
+                  View Project <ArrowRight size={14} />
                 </span>
               </Link>
             ))}
@@ -342,11 +337,11 @@ export default function AIStudiosPage() {
         </section>
 
         {/* 6. EXPERIENCE & DIFFERENTIATION */}
-        <section className="mb-20 grid lg:grid-cols-2 gap-12 items-center">
-          <div className="space-y-8">
+        <section className="mb-16 md:mb-24 grid lg:grid-cols-2 gap-12 items-center">
+          <div className="space-y-7">
             <div className="space-y-2">
               <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent">
-                Experience & Differentiation
+                Experience &amp; Differentiation
               </p>
               <h2 className="text-3xl md:text-5xl font-black uppercase leading-none">
                 Why <span className="text-primary-accent italic">DP AI Studio</span>
@@ -385,10 +380,10 @@ export default function AIStudiosPage() {
                     {item.num}
                   </span>
                   <div>
-                    <h3 className="text-base font-bold uppercase tracking-wider text-white mb-1">
+                    <h3 className="text-base md:text-lg font-bold uppercase tracking-wider text-white mb-1">
                       {item.t}
                     </h3>
-                    <p className="text-sm text-zinc-400 font-light leading-relaxed">
+                    <p className="text-sm md:text-base text-zinc-300 font-light leading-relaxed">
                       {item.d}
                     </p>
                   </div>
@@ -396,7 +391,7 @@ export default function AIStudiosPage() {
               ))}
             </ul>
           </div>
-          <div className="relative aspect-[4/3] rounded-[2.5rem] overflow-hidden border border-white/10 shadow-xl">
+          <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden border border-white/15 shadow-xl">
             <Image
               src="/images/kerala-ai-studio-cinematic.png"
               alt="DP AI Studio cinematic commercial film production"
@@ -408,16 +403,16 @@ export default function AIStudiosPage() {
         </section>
 
         {/* 7. INDUSTRIES & BRAND APPLICATIONS */}
-        <section className="mb-20 p-8 md:p-12 rounded-[2.5rem] border border-white/10 bg-white/[0.02]">
+        <section className="mb-16 md:mb-24 border-t border-white/10 pt-12">
           <div className="max-w-3xl mb-8 space-y-2">
             <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent">
-              Industries & Brand Applications
+              Industries &amp; Brand Applications
             </p>
             <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight text-white">
               Commercial Sectors We Produce For
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-5">
             {[
               "Fashion & lifestyle",
               "Beauty & skincare",
@@ -430,7 +425,7 @@ export default function AIStudiosPage() {
             ].map((sector) => (
               <div
                 key={sector}
-                className="p-4 rounded-2xl border border-white/10 bg-black/30 text-sm font-medium text-zinc-200"
+                className="border-l-2 border-primary-accent/70 pl-4 py-1 text-sm md:text-base font-medium text-zinc-200"
               >
                 {sector}
               </div>
@@ -439,8 +434,8 @@ export default function AIStudiosPage() {
         </section>
 
         {/* 8. OUR PROCESS */}
-        <section className="mb-20 p-8 md:p-12 rounded-[2.5rem] border border-white/10 bg-white/[0.02]">
-          <div className="max-w-3xl mb-8 space-y-2">
+        <section className="mb-16 md:mb-24 space-y-8">
+          <div className="max-w-3xl space-y-2">
             <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent">
               Our Process
             </p>
@@ -448,7 +443,7 @@ export default function AIStudiosPage() {
               A Structured Studio Production Workflow
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-6 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { step: "01", title: "Brief & Discovery", desc: "Align on commercial goals, audience, deliverables, and timeline." },
               { step: "02", title: "Creative Strategy & Concept", desc: "Develop campaign narrative, treatment, and visual direction." },
@@ -459,15 +454,15 @@ export default function AIStudiosPage() {
             ].map((stage) => (
               <div
                 key={stage.step}
-                className="p-5 rounded-2xl border border-white/10 bg-black/30 space-y-2"
+                className="p-7 rounded-3xl border border-white/15 bg-white/[0.03] space-y-3"
               >
-                <span className="text-xs font-mono text-primary-accent block">
-                  {stage.step}
+                <span className="text-xs font-mono font-bold text-primary-accent block tracking-widest">
+                  STAGE {stage.step}
                 </span>
-                <h3 className="text-xs font-black uppercase tracking-wider text-white">
+                <h3 className="text-base md:text-lg font-black uppercase tracking-tight text-white">
                   {stage.title}
                 </h3>
-                <p className="text-xs text-zinc-400 font-light leading-relaxed">
+                <p className="text-sm text-zinc-300 font-light leading-relaxed">
                   {stage.desc}
                 </p>
               </div>
@@ -476,23 +471,23 @@ export default function AIStudiosPage() {
         </section>
 
         {/* 9. FINAL CTA */}
-        <div className="py-20 text-center border-t border-white/10">
+        <section className="rounded-[2.5rem] border border-primary-accent/35 bg-white/[0.03] px-6 py-14 md:px-12 md:py-20 text-center">
           <p className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent mb-4">
             Collaborate With DP AI Studio
           </p>
-          <h2 className="text-4xl md:text-6xl font-black uppercase mb-6 text-white leading-[0.95]">
+          <h2 className="text-3xl sm:text-4xl md:text-6xl font-black uppercase mb-6 text-white leading-[0.95]">
             Discuss Your Next <span className="text-primary-accent italic">Commercial Production</span>
           </h2>
-          <p className="text-base md:text-lg text-zinc-400 font-light max-w-2xl mx-auto mb-10 leading-relaxed">
+          <p className="text-base md:text-lg text-zinc-200 font-light max-w-2xl mx-auto mb-10 leading-relaxed">
             Partner with our studio for commercial film production, AI advertising campaigns, product films, brand films, and creative collaborations.
           </p>
           <Link
             href="/contact?subject=AI Studio Project Inquiry"
-            className="inline-flex h-16 px-12 rounded-full bg-transparent border-2 border-primary-accent text-zinc-100 font-black uppercase tracking-widest text-sm hover:scale-105 active:scale-95 transition-all shadow-xl items-center justify-center gap-3"
+            className="inline-flex h-16 px-10 md:px-12 rounded-full bg-primary-accent/15 border-2 border-primary-accent text-white font-black uppercase tracking-widest text-sm hover:bg-primary-accent hover:text-obsidian active:scale-95 transition-all shadow-xl items-center justify-center gap-3"
           >
             Discuss Your Project <ArrowRight size={17} />
           </Link>
-        </div>
+        </section>
       </div>
     </main>
   );
