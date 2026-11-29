@@ -391,10 +391,10 @@ export default function AIStudiosPage() {
               ))}
             </ul>
           </div>
-          <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden border border-white/15 shadow-xl">
+          <div className="relative aspect-video rounded-[2rem] overflow-hidden border border-white/15 shadow-xl">
             <Image
-              src="/images/kerala-ai-studio-cinematic.png"
-              alt="DP AI Studio cinematic commercial film production"
+              src="/images/portfolio/client-render.jpg"
+              alt="Luxury AI jewellery commercial compositing and visual production by DP AI Studio"
               fill
               className="object-cover"
               priority
