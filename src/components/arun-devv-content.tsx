@@ -583,24 +583,27 @@ export default function ArunDevvContent() {
           <div className="p-8 md:p-12 rounded-[2.5rem] bg-white/[0.03] border border-primary-accent/25 space-y-6">
             <div className="space-y-2">
               <span className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent font-bold block">
-                Filmmaking &amp; AI Production Consultant
+                Filmmaker, Creative Director &amp; Filmmaking and AI Production Consultant
               </span>
               <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight text-white">
                 Where Traditional Filmmaking Meets <span className="text-primary-accent italic">AI Production</span>
               </h2>
               <p className="text-xs md:text-sm font-mono uppercase tracking-wider text-zinc-400 pt-1">
-                Founder &amp; Creative Director at DP AI Studio {" · "} AI Filmmaker &amp; Cinematic Storyteller {" · "} AI-Powered Film &amp; Commercial Production
+                Founder &amp; Creative Director at DP AI Studio {" · "} Filmmaker &amp; AI Production Consultant
               </p>
             </div>
             <div className="space-y-4 text-sm md:text-base text-zinc-300 font-light leading-relaxed max-w-4xl">
               <p>
-                Arun Devv is a filmmaker, creative director and media professional working at the intersection of traditional filmmaking and artificial intelligence. With a background spanning film production, cinematic storytelling, creative direction and media, he explores how generative AI is transforming the way films, commercials, brand stories and visual content are conceived and produced.
+                I&apos;ve spent around two decades working in the media industry, learning how stories are developed, films are made, and ideas are brought to life through visuals. My work has grown from traditional media and film production into cinematic storytelling, commercial filmmaking and AI-powered production. Today, I work with AI as another creative tool in filmmaking—not as a replacement for the thinking, direction and craft behind a film.
               </p>
               <p>
-                As Founder and Creative Director of <Link href="/ai-studios" className="text-primary-accent hover:underline font-medium">DP AI Studio</Link>, Arun works on AI-powered cinematic films, commercial production, brand storytelling and creative workflows that combine filmmaking principles with emerging AI technologies.
+                At <Link href="/ai-studios" className="text-primary-accent hover:underline font-medium">DP AI Studio</Link>, I explore and produce AI-powered films, commercials, brand stories and cinematic visual projects. My approach is rooted in the fundamentals I have always valued in filmmaking: a strong idea, storytelling, composition, lighting, camera language, art direction, editing, sound and the ability to make an audience feel something.
               </p>
               <p>
-                Rather than approaching AI filmmaking as simply image or video generation, his perspective is grounded in the fundamentals of filmmaking: <strong>storytelling, direction, cinematography, lighting, composition, production design, performance, editing, continuity and sound</strong>.
+                As a Filmmaking and AI Production Consultant, I work with filmmakers, production companies, advertising agencies, creative teams and brands looking to understand where AI fits into their work. That could mean exploring an idea, planning an AI-assisted production, developing a creative workflow, producing a commercial or helping an existing team adapt to new production possibilities.
+              </p>
+              <p>
+                I believe the future of filmmaking isn&apos;t simply about which AI tool we use. It&apos;s about how we use technology with creativity, experience, judgement and an understanding of cinema. My interest lies in bringing these two worlds together—traditional filmmaking and emerging AI technologies—and finding new ways to tell stories.
               </p>
             </div>
           </div>
