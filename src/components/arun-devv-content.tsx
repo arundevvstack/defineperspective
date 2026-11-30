@@ -789,19 +789,19 @@ export default function ArunDevvContent() {
       </section>
 
       {/* STICKY CONTACT TRIGGER */}
-      <motion.div 
-        initial={{ opacity: 0, x: 100 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ delay: 2 }}
-        className="fixed bottom-10 right-10 z-[100] hidden md:block"
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.8, duration: 0.4 }}
+        className="fixed bottom-[calc(7rem+env(safe-area-inset-bottom,0px))] right-4 sm:right-6 md:right-8 z-40 max-w-[calc(100vw-2rem)] pointer-events-none"
       >
-        <Link 
+        <Link
           href="/contact"
-          className="group flex items-center gap-4 bg-primary-accent p-2 pl-8 rounded-full shadow-2xl hover:scale-105 transition-all"
+          className="pointer-events-auto group flex items-center gap-3 sm:gap-4 bg-primary-accent p-1.5 pl-4 sm:p-2 sm:pl-6 rounded-full shadow-2xl hover:brightness-110 active:scale-95 transition-all"
         >
-          <span className="text-[10px] font-black uppercase tracking-widest text-black">Start Project</span>
-          <div className="h-12 w-12 rounded-full bg-black flex items-center justify-center group-hover:bg-white transition-colors">
-            <ArrowRight size={20} className="text-primary-accent group-hover:text-black transition-colors" />
+          <span className="text-[10px] font-black uppercase tracking-widest text-black whitespace-nowrap">Start Project</span>
+          <div className="h-9 w-9 sm:h-11 sm:w-11 rounded-full bg-black flex items-center justify-center shrink-0 group-hover:bg-white transition-colors">
+            <ArrowRight size={18} className="text-primary-accent group-hover:text-black transition-colors" />
           </div>
         </Link>
       </motion.div>
