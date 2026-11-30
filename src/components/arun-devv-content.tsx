@@ -577,6 +577,145 @@ export default function ArunDevvContent() {
         </div>
       </section>
 
+      {/* PHASE 2.8: FILMMAKING & AI PRODUCTION CONSULTANT (ADDITIVE AUTHORITY & CONSULTING) */}
+      <section className="py-20 md:py-28 px-6 bg-obsidian border-t border-white/5">
+        <div className="container mx-auto max-w-6xl space-y-16">
+          <div className="p-8 md:p-12 rounded-[2.5rem] bg-white/[0.03] border border-primary-accent/25 space-y-6">
+            <div className="space-y-2">
+              <span className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent font-bold block">
+                Filmmaking &amp; AI Production Consultant
+              </span>
+              <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight text-white">
+                Where Traditional Filmmaking Meets <span className="text-primary-accent italic">AI Production</span>
+              </h2>
+              <p className="text-xs md:text-sm font-mono uppercase tracking-wider text-zinc-400 pt-1">
+                Founder &amp; Creative Director at DP AI Studio {" · "} AI Filmmaker &amp; Cinematic Storyteller {" · "} AI-Powered Film &amp; Commercial Production
+              </p>
+            </div>
+            <div className="space-y-4 text-sm md:text-base text-zinc-300 font-light leading-relaxed max-w-4xl">
+              <p>
+                Arun Devv is a filmmaker, creative director and media professional working at the intersection of traditional filmmaking and artificial intelligence. With a background spanning film production, cinematic storytelling, creative direction and media, he explores how generative AI is transforming the way films, commercials, brand stories and visual content are conceived and produced.
+              </p>
+              <p>
+                As Founder and Creative Director of <Link href="/ai-studios" className="text-primary-accent hover:underline font-medium">DP AI Studio</Link>, Arun works on AI-powered cinematic films, commercial production, brand storytelling and creative workflows that combine filmmaking principles with emerging AI technologies.
+              </p>
+              <p>
+                Rather than approaching AI filmmaking as simply image or video generation, his perspective is grounded in the fundamentals of filmmaking: <strong>storytelling, direction, cinematography, lighting, composition, production design, performance, editing, continuity and sound</strong>.
+              </p>
+            </div>
+          </div>
+
+          {/* Consulting Service Architecture */}
+          <div className="space-y-8">
+            <div className="max-w-3xl space-y-2">
+              <span className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent font-bold block">
+                Consulting Practice
+              </span>
+              <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight text-white">
+                Advisory for Filmmakers, Agencies &amp; Brands
+              </h2>
+              <p className="text-sm md:text-base text-zinc-400 font-light leading-relaxed">
+                Helping filmmakers, production companies, advertising agencies, brands and creative teams understand the opportunities, limitations and practical implementation of AI within filmmaking and commercial production.
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-6">
+              {[
+                {
+                  title: "Filmmakers & Production Companies",
+                  desc: "Practical workflow advisory covering pre-visualization, look development, hybrid production planning, continuity control, and post-production integration."
+                },
+                {
+                  title: "Advertising Agencies & Creative Teams",
+                  desc: "Creative direction frameworks, campaign feasibility reviews, and realistic scoping across AI-assisted, CGI, and conventional commercial shoots."
+                },
+                {
+                  title: "Brands & Commercial Decision-Makers",
+                  desc: "Strategic guidance on matching brand films, luxury campaigns, TVCs, and product commercials to the right production methodology and budget."
+                }
+              ].map((card) => (
+                <div key={card.title} className="p-8 rounded-3xl bg-white/[0.02] border border-white/10 space-y-3">
+                  <h3 className="text-lg font-bold uppercase tracking-tight text-white">{card.title}</h3>
+                  <p className="text-sm text-zinc-300 font-light leading-relaxed">{card.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Selected Filmography & Production Proof */}
+          <div className="space-y-6">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+              <div className="space-y-2">
+                <span className="text-xs font-mono uppercase tracking-[0.28em] text-primary-accent font-bold block">
+                  Selected Filmography &amp; Work
+                </span>
+                <h2 className="text-2xl md:text-4xl font-black uppercase tracking-tight text-white">
+                  Directed Productions at DP AI Studio
+                </h2>
+              </div>
+              <Link href="/portfolio" className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-primary-accent hover:underline">
+                View Full Portfolio <ArrowRight size={14} />
+              </Link>
+            </div>
+
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              {[
+                {
+                  title: "Red Chamber",
+                  cat: "Cinematic Case Study",
+                  href: "/case-studies/red-chamber-ai-music-video-production",
+                  desc: "Narrative virtual production exploring moody lighting, camera framing, and character continuity."
+                },
+                {
+                  title: "SHE Diamond",
+                  cat: "Jewellery Commercial",
+                  href: "/portfolio/she-diamond",
+                  desc: "Fine diamond jewellery commercial directed around specular light, reflections, and editorial pacing."
+                },
+                {
+                  title: "STILL — AI Fashion Film",
+                  cat: "Fashion Storytelling",
+                  href: "/portfolio/still-ai-fashion-film",
+                  desc: "Editorial AI fashion film focused on fabric texture, atmosphere, and composed visual rhythm."
+                },
+                {
+                  title: "BB Serum TVC",
+                  cat: "Skincare Commercial",
+                  href: "/portfolio/bb-serum-tvc",
+                  desc: "Commercial skincare spot combining macro liquid optics, clinical lighting, and colour finishing."
+                }
+              ].map((work) => (
+                <Link key={work.href} href={work.href} className="group p-6 rounded-3xl bg-white/[0.02] border border-white/10 hover:border-primary-accent/50 transition-all space-y-2">
+                  <span className="text-xs font-mono uppercase tracking-widest text-primary-accent block">{work.cat}</span>
+                  <h3 className="text-base font-black uppercase text-white group-hover:text-primary-accent transition-colors">{work.title}</h3>
+                  <p className="text-xs md:text-sm text-zinc-300 font-light leading-relaxed">{work.desc}</p>
+                </Link>
+              ))}
+            </div>
+
+            <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10 flex flex-wrap items-center justify-between gap-4 text-sm">
+              <div className="flex flex-wrap gap-6">
+                <Link href="/ai-video-production-services" className="inline-flex items-center gap-2 text-primary-accent hover:underline font-medium">
+                  AI video production services <ArrowRight size={14} />
+                </Link>
+                <Link href="/ai-tvc-production" className="inline-flex items-center gap-2 text-zinc-200 hover:text-primary-accent hover:underline font-medium">
+                  AI TVC production <ArrowRight size={14} />
+                </Link>
+                <Link href="/ai-luxury-brand-films" className="inline-flex items-center gap-2 text-zinc-200 hover:text-primary-accent hover:underline font-medium">
+                  Luxury brand films <ArrowRight size={14} />
+                </Link>
+                <Link href="/ai-commercial-production-cost-india" className="inline-flex items-center gap-2 text-zinc-200 hover:text-primary-accent hover:underline font-medium">
+                  Commercial production pricing <ArrowRight size={14} />
+                </Link>
+              </div>
+              <Link href="/contact?subject=Filmmaking %26 AI Production Consultation" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-accent/15 border border-primary-accent text-white font-bold uppercase tracking-wider text-xs hover:bg-primary-accent hover:text-black transition-all">
+                Request Consulting Session <ArrowRight size={14} />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FAQ SECTION */}
       <section className="py-24 md:py-40 px-6 bg-obsidian border-t border-white/5">
         <div className="container mx-auto max-w-5xl">
