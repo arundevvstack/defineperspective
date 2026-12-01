@@ -6,7 +6,7 @@ import GlassNavbar from "@/components/glass-navbar";
 import WhatsAppChat from "@/components/whatsapp-chat";
 import Image from "next/image";
 import Link from "next/link";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
 const SectionHeader = ({ tag, title, subtitle, align = "center", h2 = false }: any) => {
@@ -32,6 +32,7 @@ const SectionHeader = ({ tag, title, subtitle, align = "center", h2 = false }: a
 };
 
 export default function ArunDevvContent() {
+  const [showAllFaqs, setShowAllFaqs] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -237,7 +238,7 @@ export default function ArunDevvContent() {
         <div className="container mx-auto max-w-4xl px-6 relative z-10 text-center">
           <div className="space-y-6 sm:space-y-8">
             <p className="text-xs sm:text-sm font-mono uppercase tracking-[0.22em] text-primary-accent font-bold">
-              Filmmaker · Creative Director · Kerala &amp; India
+              Filmmaker · Film Director · Creative Director · Kerala &amp; India
             </p>
 
             <h1 className="text-4xl sm:text-6xl lg:text-[5.5rem] font-black uppercase leading-[0.95] tracking-tight text-white">
@@ -246,7 +247,7 @@ export default function ArunDevvContent() {
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-zinc-200 font-light leading-relaxed max-w-2xl mx-auto">
-              I have spent over 20 years working across film, media and visual storytelling. Today, I work across filmmaking, creative direction, commercial production and AI-assisted film creation—bringing storytelling, production experience and new technology together.
+              I am a Kerala-based filmmaker, film director and creative director with over 20 years of experience in film, media and visual storytelling. Today, I direct commercial films, brand films and AI-assisted film production across Kerala and India.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
@@ -298,13 +299,13 @@ export default function ArunDevvContent() {
               />
               <div className="space-y-5 text-base md:text-lg text-zinc-200 font-light leading-relaxed">
                 <p>
-                  I have spent around two decades working in the media and film industry, learning how ideas are shaped into stories and how those stories are built on set and in the edit room. My background comes from hands-on production, cinematography, visual storytelling, and working closely with crews and collaborators to solve creative and logistical problems.
+                  I have spent around two decades working in the media and film industry, learning how ideas are shaped into stories and how those stories are built on set and in the edit room. My background spans film direction, cinematography, visual storytelling, and advertising film production—working closely with crews and collaborators to solve creative and logistical problems.
                 </p>
                 <p>
-                  Over the years, the tools of media production have kept changing. Moving into AI-assisted filmmaking was a natural extension of that curiosity—testing where generative tools genuinely help visual development and commercial production, and where traditional filmmaking discipline still carries the weight.
+                  Over the years, the tools of media production have kept changing. Moving into AI-assisted filmmaking was a natural extension of that curiosity—testing where generative tools genuinely help visual development and commercial video production, and where traditional filmmaking discipline still carries the weight.
                 </p>
                 <p>
-                  Today, through <Link href="/ai-studios" className="text-primary-accent hover:underline font-medium">DP AI Studio</Link> (Define Perspective), I work from Kerala—across Kochi and Trivandrum—and collaborate on commercial films and creative projects across India.
+                  Today, as Founder and Creative Director of <Link href="/ai-studios" className="text-primary-accent hover:underline font-medium">DP AI Studio</Link> (Define Perspective), I work from Kerala—across Kochi and Trivandrum—as a commercial film director, AI filmmaker, and film production consultant collaborating across India.
                 </p>
               </div>
             </div>
@@ -325,13 +326,13 @@ export default function ArunDevvContent() {
               />
               <div className="space-y-5 text-base md:text-lg text-zinc-200 font-light leading-relaxed">
                 <p>
-                  Every film starts long before a camera rolls or a frame is generated. First comes understanding the story clearly and knowing who the film is speaking to. From there, the work is about finding the right visual language—one that fits the subject rather than forcing a style onto it.
+                  Every film starts long before a camera rolls or a frame is generated. First comes understanding the story clearly and knowing who the film is speaking to. From there, as a cinematic storyteller, the work is about finding the right visual language and camera language—one that fits the subject rather than forcing a style onto it.
                 </p>
                 <p>
                   In my practice, direction, cinematography, composition, lighting, and production design work together as one connected process. A single frame only matters because of the shot before it and the shot after it.
                 </p>
                 <p>
-                  In the edit, rhythm, sound, and continuity turn separate shots into something an audience can actually feel. Whether a commercial is shot conventionally, rendered with AI assistance, or built as a hybrid, those fundamentals decide if the film holds up.
+                  In the edit, rhythm, sound, and continuity turn separate shots into something an audience can actually feel. Whether a commercial is shot conventionally, built through AI film production, or executed as a hybrid film production, those fundamentals decide if the film holds up.
                 </p>
               </div>
             </div>
@@ -491,14 +492,12 @@ export default function ArunDevvContent() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-5 border-t border-white/10 pt-8">
             {[
-              { name: "Film Direction", detail: "Directing narrative, brand, and visual projects from treatment through final cut." },
-              { name: "Creative Direction", detail: "Shaping visual language, tone, and storytelling across campaigns." },
-              { name: "Cinematic Commercial Production", detail: "TV commercials, digital ad films, and product spots built for screen impact." },
-              { name: "AI-Assisted Film Production", detail: "Using generative and hybrid workflows where they serve the film." },
-              { name: "Brand Storytelling", detail: "Long-form and short-form films grounded in clear brand narrative." },
-              { name: "Visual Development", detail: "Look development, mood frames, and previsualization before production." },
-              { name: "Production Consulting", detail: "Practical workflow planning, feasibility, and execution guidance." },
-              { name: "Creative & Media Consulting", detail: "Helping teams integrate new production tools into real creative pipelines." }
+              { name: "Film Direction", detail: "Directing narrative, commercial films, and visual storytelling projects from treatment through final cut." },
+              { name: "Creative Direction", detail: "Shaping visual language, camera language, tone, and storytelling across cinematic campaigns." },
+              { name: "Advertising & Brand Films", detail: "TV commercials, advertising films, product films, and brand films built for screen impact." },
+              { name: "AI-Assisted & Hybrid Film Production", detail: "Directing AI-assisted films, fashion films, and hybrid productions where generative tools serve the story." },
+              { name: "Visual Development", detail: "Look development, mood frames, composition studies, and previsualization before production." },
+              { name: "Film & Creative Consulting", detail: "Media consulting and film production consulting for teams integrating new tools into real workflows." }
             ].map((item) => (
               <div key={item.name} className="py-3 border-b border-white/10 space-y-1">
                 <h3 className="text-base sm:text-lg font-bold text-white">{item.name}</h3>
@@ -562,25 +561,50 @@ export default function ArunDevvContent() {
             tag="FAQ"
             title={<>Common <span className="text-primary-accent">Questions</span></>}
           />
-          <div className="space-y-3">
-            {faqs.map((faq, i) => (
-              <details
-                key={i}
-                className="group rounded-2xl bg-white/[0.02] border border-white/10 open:border-primary-accent/35 transition-colors"
-              >
-                <summary className="cursor-pointer list-none min-h-[52px] p-5 sm:p-6 flex items-center justify-between gap-4 text-base sm:text-lg font-bold text-white select-none">
-                  <span className="flex items-start sm:items-center gap-3">
-                    <span className="mt-2 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-primary-accent" />
-                    <span>{faq.question}</span>
-                  </span>
-                  <Plus size={18} className="shrink-0 text-zinc-400 group-open:rotate-45 group-open:text-primary-accent transition-transform" />
-                </summary>
-                <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 pl-10 sm:pl-11">
-                  <p className="text-zinc-300 font-light leading-relaxed text-base">{faq.answer}</p>
+          {(() => {
+            const priorityIndices = [0, 1, 3, 6, 7, 16, 19];
+            const displayedFaqs = showAllFaqs
+              ? faqs
+              : priorityIndices.map((idx) => faqs[idx]).filter(Boolean);
+
+            return (
+              <div className="space-y-6">
+                <div id="faq-list" className="space-y-3">
+                  {displayedFaqs.map((faq) => (
+                    <details
+                      key={faq.question}
+                      className="group rounded-2xl bg-white/[0.02] border border-white/10 open:border-primary-accent/35 transition-colors"
+                    >
+                      <summary className="cursor-pointer list-none min-h-[52px] p-5 sm:p-6 flex items-center justify-between gap-4 text-base sm:text-lg font-bold text-white select-none">
+                        <span className="flex items-start sm:items-center gap-3">
+                          <span className="mt-2 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-primary-accent" />
+                          <span>{faq.question}</span>
+                        </span>
+                        <Plus size={18} className="shrink-0 text-zinc-400 group-open:rotate-45 group-open:text-primary-accent transition-transform" />
+                      </summary>
+                      <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 pl-10 sm:pl-11">
+                        <p className="text-zinc-300 font-light leading-relaxed text-base">{faq.answer}</p>
+                      </div>
+                    </details>
+                  ))}
                 </div>
-              </details>
-            ))}
-          </div>
+
+                {faqs.length > priorityIndices.length && (
+                  <div className="flex justify-center pt-2">
+                    <button
+                      type="button"
+                      aria-expanded={showAllFaqs}
+                      aria-controls="faq-list"
+                      onClick={() => setShowAllFaqs((prev) => !prev)}
+                      className="w-full sm:w-auto min-h-[48px] px-8 py-3 rounded-2xl bg-white/5 border border-white/15 text-white font-bold uppercase tracking-wider text-xs sm:text-sm hover:border-primary-accent/50 hover:text-primary-accent transition-colors"
+                    >
+                      {showAllFaqs ? "Show Fewer Questions" : "View All Questions"}
+                    </button>
+                  </div>
+                )}
+              </div>
+            );
+          })()}
         </div>
       </section>
 
