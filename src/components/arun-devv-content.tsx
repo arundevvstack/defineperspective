@@ -1,12 +1,11 @@
 "use client";
 
-import { motion, useScroll, useTransform } from "framer-motion";
 import { Plus, MessageCircle, ArrowRight, Play, Film } from "lucide-react";
 import GlassNavbar from "@/components/glass-navbar";
 import WhatsAppChat from "@/components/whatsapp-chat";
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { cn } from "@/lib/utils";
 
 const SectionHeader = ({ tag, title, subtitle, align = "center", h2 = false }: any) => {
@@ -33,14 +32,6 @@ const SectionHeader = ({ tag, title, subtitle, align = "center", h2 = false }: a
 
 export default function ArunDevvContent() {
   const [showAllFaqs, setShowAllFaqs] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"]
-  });
-
-  const heroScale = useTransform(scrollYProgress, [0, 0.2], [1, 1.1]);
-  const heroOpacity = useTransform(scrollYProgress, [0, 0.2], [1, 0.3]);
 
   const faqs = [
     {
@@ -211,7 +202,7 @@ export default function ArunDevvContent() {
   };
 
   return (
-    <main ref={containerRef} className="min-h-screen bg-obsidian text-white selection:bg-primary-accent selection:text-white overflow-x-hidden font-sans">
+    <main className="min-h-screen bg-obsidian text-white selection:bg-primary-accent selection:text-white overflow-x-clip font-sans">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -221,10 +212,7 @@ export default function ArunDevvContent() {
 
       {/* SECTION 01 — HERO */}
       <section className="relative min-h-[88vh] flex items-center justify-center pt-28 pb-16 sm:pt-32 sm:pb-20 overflow-hidden bg-black">
-        <motion.div
-          style={{ scale: heroScale, opacity: heroOpacity }}
-          className="absolute inset-0 z-0"
-        >
+        <div className="absolute inset-0 z-0">
           <Image
             src="/images/arun-devv/arun-4.jpg"
             alt="Arun Devv — Filmmaker and Creative Director"
@@ -233,7 +221,7 @@ export default function ArunDevvContent() {
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/45 to-black" />
-        </motion.div>
+        </div>
 
         <div className="container mx-auto max-w-4xl px-6 relative z-10 text-center">
           <div className="space-y-6 sm:space-y-8">
