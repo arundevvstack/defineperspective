@@ -1,6 +1,6 @@
 "use client";
 
-import { Plus, MessageCircle, ArrowRight, Play, Film } from "lucide-react";
+import { Plus, MessageCircle, ArrowRight, Play } from "lucide-react";
 import GlassNavbar from "@/components/glass-navbar";
 import WhatsAppChat from "@/components/whatsapp-chat";
 import Image from "next/image";
@@ -423,8 +423,8 @@ export default function ArunDevvContent() {
                 title: "STILL — AI Fashion Film",
                 category: "Fashion Storytelling",
                 href: "/portfolio/still-ai-fashion-film",
-                image: null,
-                alt: "STILL — AI Fashion Film"
+                image: "https://img.youtube.com/vi/2BStEag6_ro/maxresdefault.jpg",
+                alt: "STILL — AI Fashion Film still"
               }
             ].map((work) => (
               <Link
@@ -433,21 +433,12 @@ export default function ArunDevvContent() {
                 className="group rounded-3xl overflow-hidden bg-black/50 border border-white/10 hover:border-primary-accent/50 transition-all flex flex-col"
               >
                 <div className="relative aspect-video w-full bg-zinc-950 overflow-hidden">
-                  {work.image ? (
-                    <Image
-                      src={work.image}
-                      alt={work.alt}
-                      fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-700"
-                    />
-                  ) : (
-                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-zinc-900 via-black to-zinc-950">
-                      <Film size={28} className="text-primary-accent" />
-                      <span className="text-xs font-mono uppercase tracking-[0.2em] text-zinc-400">
-                        Fashion Film
-                      </span>
-                    </div>
-                  )}
+                  <Image
+                    src={work.image}
+                    alt={work.alt}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
                 </div>
                 <div className="p-6 flex items-center justify-between gap-4">
