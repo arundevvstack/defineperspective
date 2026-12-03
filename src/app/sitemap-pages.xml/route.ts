@@ -57,10 +57,11 @@ export async function GET() {
     '/knowledge-center',
   ];
 
-  // 2. Discover App Router Knowledge Center, Industry, and Location Pages
+  // 2. Discover App Router Knowledge Center, Industry, Location, and Blog Pages
   const discoveredKnowledgeCenterRoutes = discoverAppRoutes('knowledge-center');
   const discoveredIndustryRoutes = discoverAppRoutes('industries');
   const discoveredLocationRoutes = discoverAppRoutes('locations');
+  const discoveredBlogRoutes = discoverAppRoutes('blog');
   
   // Merge static routes and automatically discovered routes (removing duplicates)
   const allStaticRoutes = Array.from(new Set([
@@ -68,6 +69,7 @@ export async function GET() {
     ...discoveredKnowledgeCenterRoutes,
     ...discoveredIndustryRoutes,
     ...discoveredLocationRoutes,
+    ...discoveredBlogRoutes,
   ]));
 
   // 3. Dynamic Routes from content_pages (excluding unrouted services and legacy redirects)

@@ -27,6 +27,13 @@ export const metadata: Metadata = {
         alt: "Kerala’s AI Production Revolution"
       }
     ]
+  },
+  alternates: {
+    canonical: "https://defineperspective.in/blog/ai-video-production-studio-kerala-india"
+  },
+  robots: {
+    index: true,
+    follow: true
   }
 };
 
