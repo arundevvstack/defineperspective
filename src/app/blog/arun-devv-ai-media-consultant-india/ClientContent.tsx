@@ -112,7 +112,8 @@ export default function ArunDevvConsultantBlog() {
             <div className="mb-32">
               <h2 className="text-[10px] font-black uppercase tracking-[0.4em] text-primary-accent mb-8">01. The Tectonic Shift</h2>
               <p className="text-xl md:text-[2.2rem] text-zinc-300 font-light leading-snug mb-12 first-letter:text-5xl md:first-letter:text-7xl first-letter:font-black first-letter:text-primary-accent first-letter:mr-3 first-letter:float-left uppercase tracking-tighter">
-                In 2026, the digital landscape in Kerala—from the bustling tech hubs of Kochi to the creative corridors of Trivandrum—has shifted. Traditional content is no longer enough. Brands now require **scalable content systems** that leverage artificial intelligence to maintain a competitive edge. At the forefront of this revolution is **Arun Devv**, Senior Content Strategist and Lead Media Consultant at **Define Perspective**.
+                Across Kerala—from Kochi to Trivandrum—and commercial hubs in India, brands are rethinking how films and campaigns are produced. Combining around 20 years in media and film production with AI-assisted workflows,{" "}
+                <Link href="/arun-devv" className="text-white underline decoration-primary-accent hover:text-primary-accent">Arun Devv</Link> works as a Filmmaker, Creative Director, and AI Production Consultant at Define Perspective (DP AI Studio).
               </p>
             </div>
 
@@ -120,15 +121,18 @@ export default function ArunDevvConsultantBlog() {
             <div className="space-y-40 text-zinc-400 font-light leading-relaxed text-xl pb-32">
               <section className="scroll-mt-32">
                 <h2 className="text-3xl md:text-6xl font-black text-white uppercase mb-10 leading-[0.9] tracking-tighter">
-                   The Architect Of <br /><span className="text-primary-accent italic">Content Systems_</span>
+                   Filmmaking Craft &amp; <br /><span className="text-primary-accent italic">AI Production_</span>
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
                   <div className="space-y-8">
                     <p>
-                      Arun Devv doesn't just create content; he engineers systems. As brands in India face an oversaturated market, Arun’s approach focuses on "Intelligence-First Production."
+                      Rather than treating AI as a replacement for directing, Arun treats generative tools as part of a broader filmmaking workflow grounded in story, cinematography, lighting, editing, and sound.
                     </p>
                     <p>
-                      By integrating advanced workflows into <Link href="/locations/kerala" className="text-white underline decoration-primary-accent">AI video production in Kerala</Link>, he enables brands to produce 10x the output without compromising on the premium quality expected of a <Link href="/services/ad-film-production" className="text-white underline decoration-primary-accent">top-tier ad film production</Link> house.
+                      Through{" "}
+                      <Link href="/locations/kerala" className="text-white underline decoration-primary-accent">AI video production in Kerala</Link>,{" "}
+                      <Link href="/services/ad-film-production" className="text-white underline decoration-primary-accent">commercial ad film direction</Link>, and{" "}
+                      <Link href="/ai-startup-commercials" className="text-white underline decoration-primary-accent">AI startup commercial production</Link>, DP AI Studio helps founders, agencies, and brands plan practical hybrid and AI-assisted campaigns.
                     </p>
                   </div>
                   <div className="relative aspect-square rounded-[3rem] overflow-hidden border border-white/10 group">

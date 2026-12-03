@@ -430,6 +430,9 @@ export default function AIProductionRevolutionContent() {
                      </div>
                    ))}
                 </div>
+                <p className="mt-10 text-zinc-300 leading-relaxed">
+                  Explore how our regional production hubs support commercial campaigns across <Link href="/locations/kerala" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Kerala</Link>, <Link href="/locations/kochi" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Kochi</Link>, and <Link href="/locations/trivandrum" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Trivandrum</Link>, led by filmmaker and creative director <Link href="/arun-devv" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Arun Devv</Link>.
+                </p>
               </section>
 
             </div>

@@ -71,6 +71,7 @@ export default function GlassFooter() {
                <ul className="flex flex-col items-start gap-4 text-sm text-zinc-400 font-light">
                   <li><Link href="/ai-content-creation-video-production-course-india" className="hover:text-primary-accent transition uppercase tracking-widest text-[10px] font-bold text-white">Academy Course</Link></li>
                   <li><Link href="/knowledge-center" className="hover:text-primary-accent transition uppercase tracking-widest text-[10px]">Knowledge Center</Link></li>
+                  <li><Link href="/blog" className="hover:text-primary-accent transition uppercase tracking-widest text-[10px]">Blog &amp; Insights</Link></li>
                   <li><Link href="/analysis" className="hover:text-primary-accent transition uppercase tracking-widest text-[10px]">Security Console</Link></li>
                   <li><Link href="/arun-devv" className="hover:text-primary-accent transition uppercase tracking-widest text-[10px]">Arun Devv</Link></li>
                </ul>
