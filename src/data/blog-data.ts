@@ -15,7 +15,7 @@ export const BLOGS = [
     date: "May 19, 2026",
     author: "DP Editorial Team",
     category: "Production",
-    image: "/images/blog/ai-video-production-kerala.webp"
+    image: "/images/arun-devv/arun-2.jpg"
   },
   {
     slug: "how-ai-commercial-production-reduces-costs",
@@ -42,7 +42,7 @@ export const BLOGS = [
     date: "May 16, 2026",
     author: "DP Editorial Team",
     category: "AI Production // Cinematic Advertising",
-    image: "/images/blog/ai-video-production-kerala.webp"
+    image: "/images/arun-devv/arun-5.jpg"
   },
   {
     slug: "ai-theatre-ads-kochi",
@@ -105,7 +105,7 @@ export const BLOGS = [
     date: "May 5, 2026",
     author: "DP AI Studio",
     category: "Local Impact",
-    image: "/images/blog/kochi-ai-studio-office.png"
+    image: "/images/clients/kumbayah/van-marketing.jpg"
   },
   {
     slug: "future-ai-video-production-kerala-2026",
@@ -195,7 +195,7 @@ export const BLOGS = [
     date: "April 12, 2024",
     author: "Define Labs",
     category: "Strategy",
-    image: "/images/blog/d2c-ads-hero.png"
+    image: "/images/clients/kumbayah/product-splash.jpg"
   },
   {
     slug: "virtual-production-revolution",
