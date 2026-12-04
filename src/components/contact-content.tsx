@@ -9,7 +9,7 @@ import {
 import dynamic from "next/dynamic";
 import GlassNavbar from "@/components/glass-navbar";
 import { cn } from "@/lib/utils";
-import { submitUniversalForm } from "@/app/actions/submit-form";
+import { submitContactForm } from "@/app/actions/submit-form";
 
 // Dynamic import for the FAQ section to optimize initial load
 const FAQSection = dynamic(() => import("@/components/faq-section"), { ssr: false });
@@ -38,7 +38,7 @@ function ContactForm() {
       });
       formPayload.append("form_type", "Strategic Consultation Request");
 
-      const result = await submitUniversalForm(formPayload);
+      const result = await submitContactForm(formPayload);
 
       if (result.success) {
         setIsSuccess(true);
