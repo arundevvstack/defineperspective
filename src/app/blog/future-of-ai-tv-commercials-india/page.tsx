@@ -217,6 +217,9 @@ export default function FutureAITVCommercialsPage() {
                 <p>
                   By creating dynamic regional cuts of a single AI TVC, national brands can speak naturally to local consumers. Whether it is adjusting characters, backdrops, or voiceovers, our neural pipelines translate assets with unmatched velocity. This is how DP AI Studio secures its place as India's premier <Link href="/video-production" className="text-white underline decoration-primary-accent transition-colors hover:text-primary-accent">AI Video Production Company</Link>.
                 </p>
+                <p className="mt-6">
+                  To see these commercial workflows in practice, review our verified <Link href="/portfolio/bb-serum-tvc" className="text-white underline decoration-primary-accent transition-colors hover:text-primary-accent">BB Serum TVC</Link> skincare spot and <Link href="/portfolio/she-diamond" className="text-white underline decoration-primary-accent transition-colors hover:text-primary-accent">SHE Diamond</Link> jewellery commercial, or explore our dedicated <Link href="/ai-tvc-production" className="text-white underline decoration-primary-accent transition-colors hover:text-primary-accent">AI TVC production</Link> services.
+                </p>
               </section>
 
             </div>

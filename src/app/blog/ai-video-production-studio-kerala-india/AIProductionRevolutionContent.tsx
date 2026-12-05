@@ -142,7 +142,7 @@ export default function AIProductionRevolutionContent() {
             
             <div className="mb-32">
               <p className="text-xl md:text-4xl text-zinc-300 font-light leading-snug mb-12 first-letter:text-5xl md:first-letter:text-7xl first-letter:font-black first-letter:text-primary-accent first-letter:mr-3 first-letter:float-left">
-                In 2026, the traditional landscape of media production is undergoing a seismic shift. Kerala, a region historically celebrated for its high-fidelity storytelling, is now at the forefront of a neural revolution. Define Perspective (DP AI Studio) is leading this charge, transforming how brands perceive <Link href="/services/ai-video-production" className="text-white underline decoration-primary-accent transition-colors">AI Video Production Kerala</Link> and across India. 
+                In 2026, the traditional landscape of media production is undergoing a seismic shift. Kerala, a region historically celebrated for its high-fidelity storytelling, is now at the forefront of a neural revolution. Define Perspective (DP AI Studio) is leading this charge, transforming how brands perceive <Link href="/ai-video-production" className="text-white underline decoration-primary-accent transition-colors">AI Video Production Kerala</Link> and across India. 
               </p>
 
               <motion.div 
@@ -208,7 +208,7 @@ export default function AIProductionRevolutionContent() {
                       At DP AI Studio, we’ve re-engineered the entire filmmaking pipeline. By integrating generative AI at the core of our <Link href="/ai-commercial-production-india" className="text-white underline decoration-primary-accent transition-colors">AI Commercial Production</Link> workflow, we deliver 8K cinematic visuals that look like million-dollar shoots—at a fraction of the cost.
                     </p>
                     <p>
-                      Our neural rendering engines allow us to simulate complex environments, lighting, and character performances without ever setting foot on a traditional soundstage. This isn&apos;t just about speed; it&apos;s about a level of visual fidelity that was previously impossible. From hyper-realistic product rendering to surreal, cinematic landscapes, our AI-native workflow pushes the boundaries of <Link href="/services/ai-video-production" className="text-white underline decoration-primary-accent transition-colors">AI Video Production India</Link>.
+                      Our neural rendering engines allow us to simulate complex environments, lighting, and character performances without ever setting foot on a traditional soundstage. This isn&apos;t just about speed; it&apos;s about a level of visual fidelity that was previously impossible. From hyper-realistic product rendering to surreal, cinematic landscapes, our AI-native workflow pushes the boundaries of <Link href="/ai-video-production" className="text-white underline decoration-primary-accent transition-colors">AI Video Production India</Link>.
                     </p>
                   </div>
                   <div className="relative aspect-square rounded-[3rem] overflow-hidden border border-white/10 shadow-2xl">
@@ -288,7 +288,7 @@ export default function AIProductionRevolutionContent() {
                 <div className="grid lg:grid-cols-2 gap-16 items-start">
                    <div className="space-y-12">
                      <p>
-                       Our workflow is a fusion of human intent and neural execution. Unlike agencies that use AI as a gimmick, we’ve built a foundational <Link href="/services/ai-ad-film-agency-kerala" className="text-white underline decoration-primary-accent transition-colors">AI ad film agency in Kerala</Link> based on technical mastery.
+                       Our workflow is a fusion of human intent and neural execution. Unlike agencies that use AI as a gimmick, we’ve built a foundational <Link href="/ai-ad-film-agency-kerala" className="text-white underline decoration-primary-accent transition-colors">AI ad film agency in Kerala</Link> based on technical mastery.
                      </p>
                      <div className="space-y-6">
                         {[
@@ -397,7 +397,7 @@ export default function AIProductionRevolutionContent() {
                         We are entering the era of "Autonomous Brand Media." In the coming years, AI advertising will move toward hyper-personalized, real-time storytelling where ad films adapt to the viewer&apos;s intent and context instantly. 
                       </p>
                       <p>
-                        At DP AI Studio, we are already building the foundation for this <Link href="/services/ai-video-production" className="text-white underline decoration-primary-accent transition-colors">AI Film Production Company India</Link> landscape. Our R&amp;D is focused on creating dynamic neural assets that can live across multiple platforms while maintaining a singular, cohesive brand voice.
+                        At DP AI Studio, we are already building the foundation for this <Link href="/ai-video-production" className="text-white underline decoration-primary-accent transition-colors">AI Film Production Company India</Link> landscape. Our R&amp;D is focused on creating dynamic neural assets that can live across multiple platforms while maintaining a singular, cohesive brand voice.
                       </p>
                    </div>
                    <div className="relative aspect-square w-full lg:w-[400px] rounded-[3rem] overflow-hidden border border-white/10 rotate-3 hover:rotate-0 transition-transform duration-500">
@@ -430,6 +430,9 @@ export default function AIProductionRevolutionContent() {
                      </div>
                    ))}
                 </div>
+                <p className="mt-10 text-zinc-300 leading-relaxed">
+                  Explore how our regional production hubs support commercial campaigns across <Link href="/locations/kerala" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Kerala</Link>, <Link href="/locations/kochi" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Kochi</Link>, and <Link href="/locations/trivandrum" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Trivandrum</Link>, led by filmmaker and creative director <Link href="/arun-devv" className="text-white underline decoration-primary-accent hover:text-primary-accent transition-colors">Arun Devv</Link>.
+                </p>
               </section>
 
             </div>

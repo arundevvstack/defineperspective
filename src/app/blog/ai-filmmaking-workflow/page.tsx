@@ -217,6 +217,9 @@ export default function AIFilmmakingWorkflowPage() {
                 <p>
                   Our editors scale the resolution to 8K using specialized neural super-resolution networks, apply custom cinematic film grain, color grade the shots inside DaVinci Resolve, and design a custom spatial soundscape that brings the visuals to life. This is the hallmark of elite <Link href="/ai-tvc-production" className="text-white underline decoration-primary-accent transition-colors hover:text-primary-accent">AI TVC Production</Link> in India.
                 </p>
+                <p className="mt-6">
+                  For a closer look at how these stages hold together in a finished production, examine the <Link href="/case-studies/red-chamber-ai-music-video-production" className="text-white underline decoration-primary-accent transition-colors hover:text-primary-accent">Red Chamber</Link> virtual production case study or read about the directing approach of <Link href="/arun-devv" className="text-white underline decoration-primary-accent transition-colors hover:text-primary-accent">Arun Devv</Link>.
+                </p>
               </section>
 
             </div>
