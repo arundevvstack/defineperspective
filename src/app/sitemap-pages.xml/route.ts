@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { supabase } from '@/lib/supabase';
 import { supabaseAdmin } from '@/lib/supabase-admin';
-import { discoverAppRoutes } from '@/lib/route-discovery';
+import { BLOGS } from '@/data/blog-data';
 
 export const revalidate = 3600; // Cache for 1 hour
 
@@ -57,11 +57,37 @@ export async function GET() {
     '/knowledge-center',
   ];
 
-  // 2. Discover App Router Knowledge Center, Industry, Location, and Blog Pages
-  const discoveredKnowledgeCenterRoutes = discoverAppRoutes('knowledge-center');
-  const discoveredIndustryRoutes = discoverAppRoutes('industries');
-  const discoveredLocationRoutes = discoverAppRoutes('locations');
-  const discoveredBlogRoutes = discoverAppRoutes('blog');
+  // 2. Deterministic Bundled App Router Routes (Knowledge Center, Industries, Locations, Blog)
+  const discoveredKnowledgeCenterRoutes = [
+    '/knowledge-center/ai-image-generation-workflow',
+    '/knowledge-center/ai-music-video-production-guide',
+    '/knowledge-center/character-consistency-ai-filmmaking',
+    '/knowledge-center/cinematic-lighting-ai-filmmaking',
+    '/knowledge-center/how-we-created-red-chamber',
+  ];
+  const discoveredIndustryRoutes = [
+    '/industries/automobile',
+    '/industries/beauty-cosmetics',
+    '/industries/e-commerce',
+    '/industries/education',
+    '/industries/fashion',
+    '/industries/fashion-apparel',
+    '/industries/finance-banking',
+    '/industries/healthcare',
+    '/industries/hospitality',
+    '/industries/real-estate',
+    '/industries/restaurants',
+    '/industries/saas-tech',
+  ];
+  const discoveredLocationRoutes = [
+    '/locations/dubai',
+    '/locations/india',
+    '/locations/kerala',
+    '/locations/kochi',
+    '/locations/mumbai',
+    '/locations/trivandrum',
+  ];
+  const discoveredBlogRoutes = BLOGS.map((post) => `/blog/${post.slug}`);
   
   // Merge static routes and automatically discovered routes (removing duplicates)
   const allStaticRoutes = Array.from(new Set([
