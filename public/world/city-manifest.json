@@ -1,0 +1,20 @@
+{
+  "name": "DP AI City",
+  "headquarters": "DP AI Corp",
+  "brand": "DP AI Studio — Define Perspective",
+  "phase": "Phase 1 — City Foundation & HQ Exterior",
+  "environment": {
+    "biome": "Tropical Coastal Plateau",
+    "lighting": "Natural Daylight",
+    "materials": ["Natural Laterite & Granite Stone", "Warm Teak Timber", "Low-Iron Architectural Glass", "Brushed Anodized Metal"],
+    "distantFeatures": "Low Tropical Mountain Horizon"
+  },
+  "zones": [
+    { "id": "arrival-causeway", "name": "Arrival Causeway", "category": "Infrastructure" },
+    { "id": "botanical-lakefront", "name": "Botanical Lakefront", "category": "Landscape" },
+    { "id": "civic-plaza", "name": "Central Civic Plaza", "category": "Public Space" },
+    { "id": "dp-ai-corp-atrium", "name": "DP AI Corp Headquarters", "category": "Headquarters" },
+    { "id": "green-corridor-overlook", "name": "Canopy Corridor Overlook", "category": "Parkland" }
+  ]
+}
+
