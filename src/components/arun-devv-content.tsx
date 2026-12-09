@@ -615,21 +615,6 @@ export default function ArunDevvContent() {
         </div>
       </section>
 
-      {/* ENTITY CONTEXT LAYER */}
-      <section className="sr-only" aria-hidden="false">
-        <h2>Arun Devv — Filmmaker &amp; Creative Director</h2>
-        <article>
-          <h3>Professional Profile</h3>
-          <p>
-            Arun Devv is a filmmaker, creative director, and AI production consultant based in Kerala, India, with over 20 years of experience in film, media, cinematography, and visual storytelling. He is Founder and Creative Director at DP AI Studio / Define Perspective.
-          </p>
-          <h3>Location &amp; Practice</h3>
-          <p>
-            Based in Kerala (Kochi and Trivandrum), Arun Devv works on commercial film production, AI-assisted filmmaking, creative direction, and production consulting across India.
-          </p>
-        </article>
-      </section>
-
       <WhatsAppChat />
     </main>
   );

@@ -148,14 +148,6 @@ export default function CinematicHero({ mode }: { mode: string }) {
 
         </div>
       </div>
-
-      {/* Decorative Schema-ready text (hidden but present for SEO/AI parsing) */}
-      <div className="sr-only">
-        <section>
-          <h2>{isAI ? "AI Video Production Kerala & India" : "Video Production Company Kerala"}</h2>
-          <p>{isAI ? "Define Perspective is a premium video production company in Kochi specializing in cinematic AI workflows." : "Define Perspective delivers elite cinematic brand films and corporate video production services in Kerala."}</p>
-        </section>
-      </div>
     </section>
   );
 }

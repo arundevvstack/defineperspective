@@ -18,7 +18,6 @@ import Link from "next/link";
 import GlassNavbar from "@/components/glass-navbar";
 import LeadCaptureForm from "@/components/lead-capture-form";
 import FAQSection from "@/components/faq-section";
-import SemanticSeoLayer from "@/components/semantic-seo-layer";
 import { cn } from "@/lib/utils";
 
 interface PillarPageTemplateProps {
@@ -45,7 +44,6 @@ export default function PillarPageTemplate({
   return (
     <main className="min-h-screen bg-obsidian text-white overflow-x-hidden">
       <GlassNavbar />
-      <SemanticSeoLayer />
       
       {/* 1. CINEMATIC HERO */}
       <section className="relative pt-40 pb-32 px-6 md:px-12 border-b border-white/5 overflow-hidden">

@@ -22,22 +22,17 @@ export const metadata: Metadata = {
 
 const schema = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Define Perspective (DP AI Studio) Chennai",
-  "image": "https://defineperspective.in/images/main-logo.png",
+  "@type": "Service",
+  "name": "Define Perspective (DP AI Studio) — AI Video Production Chennai",
+  "serviceType": "AI Video Production & Cinematic Brand Films",
   "url": "https://defineperspective.in/ai-video-production-chennai",
-  "telephone": "+91-7012941696",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Chennai Media Zone",
-    "addressLocality": "Chennai",
-    "addressRegion": "Tamil Nadu",
-    "addressCountry": "IN"
+  "provider": {
+    "@id": "https://defineperspective.in/#organization"
   },
-  "sameAs": [
-    "https://instagram.com/defineperspective/",
-    "https://youtube.com/@DefinePerspective"
-  ]
+  "areaServed": {
+    "@type": "City",
+    "name": "Chennai"
+  }
 };
 
 export default function ChennaiPage() {

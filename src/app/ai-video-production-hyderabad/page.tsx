@@ -23,22 +23,17 @@ export const metadata: Metadata = {
 
 const schema = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Define Perspective (DP AI Studio) Hyderabad",
-  "image": "https://defineperspective.in/images/main-logo.png",
+  "@type": "Service",
+  "name": "Define Perspective (DP AI Studio) — AI Video Production Hyderabad",
+  "serviceType": "AI Video Production & Digital Commercials",
   "url": "https://defineperspective.in/ai-video-production-hyderabad",
-  "telephone": "+91-7012941696",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Hyderabad IT District",
-    "addressLocality": "Hyderabad",
-    "addressRegion": "Telangana",
-    "addressCountry": "IN"
+  "provider": {
+    "@id": "https://defineperspective.in/#organization"
   },
-  "sameAs": [
-    "https://instagram.com/defineperspective/",
-    "https://youtube.com/@DefinePerspective"
-  ]
+  "areaServed": {
+    "@type": "City",
+    "name": "Hyderabad"
+  }
 };
 
 export default function HyderabadPage() {

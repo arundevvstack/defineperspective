@@ -23,22 +23,17 @@ export const metadata: Metadata = {
 
 const schema = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Define Perspective (DP AI Studio) Bangalore",
-  "image": "https://defineperspective.in/images/main-logo.png",
+  "@type": "Service",
+  "name": "Define Perspective (DP AI Studio) — AI Video Production Bangalore",
+  "serviceType": "AI Video Production & SaaS Brand Films",
   "url": "https://defineperspective.in/ai-video-production-bangalore",
-  "telephone": "+91-7012941696",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Bangalore Tech Region",
-    "addressLocality": "Bangalore",
-    "addressRegion": "Karnataka",
-    "addressCountry": "IN"
+  "provider": {
+    "@id": "https://defineperspective.in/#organization"
   },
-  "sameAs": [
-    "https://linkedin.com/company/defineperspective",
-    "https://youtube.com/@DefinePerspective"
-  ]
+  "areaServed": {
+    "@type": "City",
+    "name": "Bangalore"
+  }
 };
 
 export default function BangalorePage() {

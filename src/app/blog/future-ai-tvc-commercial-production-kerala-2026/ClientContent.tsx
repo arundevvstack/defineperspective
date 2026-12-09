@@ -415,12 +415,6 @@ export default function BlogPage() {
            </motion.div>
         </div>
       </section>
-
-      {/* Semantic Keyword Layer (Hidden but crawlable) */}
-      <section className="sr-only">
-        <h2>AI Video Production Services India</h2>
-        <p>Best AI Video Production Company in Kerala, Best AI TVC Production Company India, AI Video Production Kerala, AI Commercial Production India, AI Ad Film Makers Kerala, AI Video Creator Trivandrum, AI Production House Kochi, AI Advertising Agency India, AI Cinematic Commercial Production, AI Product Advertisement India, AI CGI Commercial Kerala, AI TV Commercial Production South India, AI Filmmaking Studio India, AI Reel Production Kerala, AI Brand Film Company India, AI Content Production Company Kerala, AI Generated TVC India, AI Marketing Video Production.</p>
-      </section>
     </main>
   );
 }

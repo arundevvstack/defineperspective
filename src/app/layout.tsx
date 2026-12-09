@@ -19,7 +19,6 @@ import GlassFooter from "@/components/glass-footer";
 import GlobalTacticalHUD from "@/components/global-tactical-hud";
 import MatrixRain from "@/components/matrix-rain";
 import ThemeInitializer from "@/components/theme-initializer";
-import SemanticSeoLayer from "@/components/semantic-seo-layer";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
@@ -154,7 +153,6 @@ export default function RootLayout({
           <div className="print:hidden">
             <MatrixRain />
             <GlobalTacticalHUD />
-            <SemanticSeoLayer />
           </div>
           {children}
           <div className="print:hidden">

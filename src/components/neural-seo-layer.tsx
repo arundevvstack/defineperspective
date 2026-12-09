@@ -9,7 +9,6 @@ export default function NeuralSeoLayer() {
   const [schema, setSchema] = useState<any>(null);
 
   useEffect(() => {
-    console.log("Supabase URL in browser:", process.env.NEXT_PUBLIC_SUPABASE_URL);
     async function hydratePageIntelligence() {
       // 1. Get slug from pathname
       const slug = pathname === '/' ? 'home' : pathname.slice(1);
@@ -46,7 +45,7 @@ export default function NeuralSeoLayer() {
             "@type": "Organization",
             "name": "Define Perspective",
             "url": "https://defineperspective.in",
-            "logo": "https://defineperspective.in/logo.png",
+            "logo": "https://defineperspective.in/images/main-logo.png",
             "description": "Elite media solutions combining cinematic filmmaking with advanced AI video production in Kerala and India.",
             "sameAs": [
               "https://facebook.com/defineperspectiveofficial/",
@@ -56,7 +55,7 @@ export default function NeuralSeoLayer() {
             ],
             "founder": {
               "@type": "Person",
-              "name": "Arun",
+              "name": "Arun Devv",
               "jobTitle": "AI Filmmaker & Media Consultant",
               "sameAs": "https://instagram.com/arun_dp"
             }
@@ -64,7 +63,7 @@ export default function NeuralSeoLayer() {
           {
             "@context": "https://schema.org",
             "@type": "Person",
-            "name": "Arun",
+            "name": "Arun Devv",
             "jobTitle": "AI Filmmaker & Media Consultant",
             "url": "https://defineperspective.in",
             "sameAs": [
